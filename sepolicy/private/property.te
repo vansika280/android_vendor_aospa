@@ -1,0 +1,12 @@
+
+# Tethering
+system_internal_prop(device_config_tethering_prop)
+
+# Luminous
+system_public_prop(penguin_luminous_prop)
+
+# Custom version
+system_internal_prop(custom_version_prop)
+
+# Penguin flight recorder
+system_internal_prop(penguin_flightlog_prop)
